@@ -2,7 +2,7 @@
   "meta": {
     "line": "Mizuno Pro (GMP/ミズノプロ/미즈노프로) + Pro Select (GPS)",
     "collectedAt": "2026-05-31",
-    "schemaVersion": "0.4",
+    "schemaVersion": "0.5",
     "sources": [
       {
         "market": "US",
@@ -29,7 +29,7 @@
       "_uncertain: 공식/리테일러 페이지에 값이 불명확해 추정/미상인 필드.",
       "KR 모델의 빈 스펙은 모델번호(1AJxx)를 일본 공식에 교차 조회해 보강함.",
       "잔존 'web' 미상이 많은 이유: 미즈노는 SKU별 웹 패턴을 구조화 필드로 공개하지 않고 마케팅 문구/비교표로만 노출 → 다수 모델 웹명 확정 불가.",
-      "weightG: 실측 무게(g). 미즈노가 무게를 공개하지 않아 39종 중 3종만 확보(28201/91701/79003), 나머지 null → 엔진은 position/size 기반 무게등급 프록시로 보완.",
+      "weightG: 실측 무게(g). 미즈노가 무게를 공개하지 않아 85종 중 3종만 확보(28201/91701/79003), 나머지 null → 엔진은 position/size 기반 무게등급 프록시로 보완.",
       "pattern: 글러브 전체 형태(型). JP/KR은 선수형/형태코드(B-D型,TK型 등), US는 web+pocket 기반 형태 요약."
     ]
   },
@@ -1774,6 +1774,2095 @@
         "leather type",
         "硬式/軟式 구분",
         "weightG"
+      ]
+    },
+    {
+      "id": "GMP-2000",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313196RG903350",
+      "name": "GMP-2000 Mizuno Pro 33.5\" Baseball Catchers Mitt",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": 33.5,
+      "sizeNote": null,
+      "pattern": "포수 미트형 (Deguchi 킵 가죽)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip Leather"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "BLACK",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-2000-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "GPS-72D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313215RG401275",
+      "name": "GPS-72D Pro Select Outfield 12.75\" Baseball Glove",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형, 깊은 포켓 (Dual H)",
+      "web": "Dual H",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "GREEN",
+          "code": "RG40"
+        },
+        {
+          "hand": "LH",
+          "color": "GREEN",
+          "code": "FR40"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-72d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "leather"
+      ]
+    },
+    {
+      "id": "GPS-73D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313330RG501275",
+      "name": "GPS-73D Pro Select 12.75\" Baseball Glove",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형, 깊은 포켓 (Shock Absorber 16)",
+      "web": "Shock Absorber 16",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "BLUE",
+          "code": "RG50"
+        },
+        {
+          "hand": "LH",
+          "color": "BLUE",
+          "code": "FR50"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-73d-pro-select-12-75",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "leather"
+      ]
+    },
+    {
+      "id": "GPS-40RDC",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313377RG4D1150",
+      "name": "GPS-40RDC Pro Select Dynacage 11.5\" Baseball Glove",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": "Dynacage 한정판",
+      "pattern": "내야형 (40R 베이스, Dynacage)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "MINT",
+          "code": "RG4D"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-40rdc-pro-select-dynacage-11-5-baseball-glove/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "leather",
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "1AJGH32223",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32223",
+      "name": "硬式用 ミズノプロ 25年春夏限定モデル 内野手用／サイズ9 (25SS 한정 내야수용)",
+      "position": "infield",
+      "positionDetail": "내야 (유격/세컨/서드)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 9",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) ベース、深めポケット、しっかり感・表面の張り感が特徴",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ×ブラック",
+          "code": "5209"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        },
+        {
+          "color": "プラムブラウン×ブロンド",
+          "code": "6880"
+        },
+        {
+          "color": "ブロンド×コルク",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32223/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH33133",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH33133",
+      "name": "硬式用 ミズノプロ Classic 限定カラー 内野手用／サイズ9 (클래식 한정 컬러 내야수용)",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 9",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) ベース、Classic ライン",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×ブロンド",
+          "code": "0980"
+        },
+        {
+          "color": "ブリック×ブロンド",
+          "code": "4680"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH33133/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH32103",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32103",
+      "name": "硬式用 ミズノプロ Classic 内野手用1／サイズ8 (클래식 내야수용1)",
+      "position": "infield",
+      "positionDetail": "내야 (유격/세컨)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 8",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) ベース、Classic ライン",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32103/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH32233",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32233",
+      "name": "硬式用 ミズノプロ 25年春夏限定モデル 内野手用／サイズ10 (25SS 한정 내야수용)",
+      "position": "infield",
+      "positionDetail": "내야 (유격/서드)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 10",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) 5mm小、深めポケット",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ×ブラック",
+          "code": "5209"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        },
+        {
+          "color": "プラムブラウン×ブロンド",
+          "code": "6880"
+        },
+        {
+          "color": "ブロンド×コルク",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32233/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH34023",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH34023",
+      "name": "硬式用 ミズノプロ CRAFTED Edition 内野F型5mm大／サイズ10 (크래프티드 에디션 내야 F형)",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 10",
+      "pattern": "内野F型、ポケット5mm大 (deep), CRAFTED Edition",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "プレキシーキップレザー (Prexy Kip Leather / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 74800
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH34023/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH30033",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH30033",
+      "name": "硬式用 ミズノプロ Classic 内野手用4／サイズ10 (클래식 내야수용4)",
+      "position": "infield",
+      "positionDetail": "내야 (유격/서드)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 10",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) ベース、Classic ライン、The Classical Gold マーク",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        },
+        {
+          "color": "ブリック×ブロンド",
+          "code": "4680"
+        },
+        {
+          "color": "ジャスミン×コルク",
+          "code": "8149"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH30033/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH30023",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH30023",
+      "name": "硬式用 ミズノプロ Classic 内野手用3／サイズ9 (클래식 내야수용3)",
+      "position": "infield",
+      "positionDetail": "내야 (유격/세컨)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 9",
+      "pattern": "TM型 ベース、幅広いポケットの間口が特長、Classic ライン",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        },
+        {
+          "color": "ブリック×ブロンド",
+          "code": "4680"
+        },
+        {
+          "color": "ジャスミン×コルク",
+          "code": "8149"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH30023/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJGH32007",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32007",
+      "name": "硬式用 ミズノプロ CRAFTED Edition 西川型／サイズ16N (크래프티드 에디션 니시카와형)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 16N",
+      "pattern": "西川型 (Nishikawa Ryoma model)、コンパクトな形状で操作性・握り替えしやすい、CRAFTED Edition",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "プレキシーエリート (Prexy Elite / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 72600
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32007/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "1AJGH32200",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32200",
+      "name": "硬式用 ミズノプロ 25年春夏限定モデル オールラウンド用／サイズ11 (25SS 한정 올라운드용)",
+      "position": "infield",
+      "positionDetail": "올라운드 (내야 겸용)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "坂本勇人型 (Sakamoto Hayato model) 10mm大、オールラウンド型",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ",
+          "code": "52"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        },
+        {
+          "color": "プラムブラウン",
+          "code": "68"
+        },
+        {
+          "color": "ブロンド",
+          "code": "80"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32200/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "position"
+      ]
+    },
+    {
+      "id": "1AJGH30007",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH30007",
+      "name": "硬式用 ミズノプロ Classic 外野手用／サイズ18N (클래식 외야수용)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N",
+      "pattern": "イチロー型 (Ichiro model)、深めのポケット、Classic ライン",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        },
+        {
+          "color": "ブリック×ブロンド",
+          "code": "4680"
+        },
+        {
+          "color": "ジャスミン×コルク",
+          "code": "8149"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH30007/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web"
+      ]
+    },
+    {
+      "id": "1AJGH32107",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32107",
+      "name": "硬式用 ミズノプロ Classic 外野手用／サイズ18N (클래식 외야수용)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N",
+      "pattern": "イチロー型 (Ichiro model)、深めポケット・広い間口、Classic ライン (3D Crafted Glove Last)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32107/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web"
+      ]
+    },
+    {
+      "id": "1AJGH34207",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH34207",
+      "name": "硬式用 ミズノプロ 限定仕様モデル 外野手用／サイズ18N (한정 사양 외야수용)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N",
+      "pattern": "外野手用 限定仕様モデル (型詳細 미상; 18N 외야형)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": null,
+        "grade": "天然皮革：牛革 (grade 미표기)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        },
+        {
+          "color": "ブロンド×コルク",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 63800
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH34207/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "pattern",
+        "leather"
+      ]
+    },
+    {
+      "id": "1AJGH32217",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32217",
+      "name": "硬式用 ミズノプロ 25年春夏限定モデル 外野手用／サイズ18N (25SS 한정 외야수용)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N",
+      "pattern": "イチロー型 (Ichiro model)、深めのポケット",
+      "web": "ヨコトジダブル芯",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ×ブラック",
+          "code": "5209"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        },
+        {
+          "color": "プラムブラウン×ブロンド",
+          "code": "6880"
+        },
+        {
+          "color": "ブロンド×コルク",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32217/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH32101",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32101",
+      "name": "硬式用 ミズノプロ Classic 投手用1(ヨコ型)／サイズ11 (클래식 투수용 요코형)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "ヨコ型 (horizontal type), Classic ライン",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンションジェイ (Harmonia Tension J / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32101/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "1AJGH32221",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32221",
+      "name": "硬式用 ミズノプロ 25年春夏限定モデル 投手用(タテ型)／サイズ11 (25SS 한정 투수용 타테형)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "タテ型 (vertical type)、深いポケットが設定しやすくコンパクトに扱いやすい型",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ",
+          "code": "52"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        },
+        {
+          "color": "プラムブラウン",
+          "code": "68"
+        },
+        {
+          "color": "ブロンド",
+          "code": "80"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32221/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web"
+      ]
+    },
+    {
+      "id": "1AJGH33201",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH33201",
+      "name": "硬式用 ミズノプロ 限定モデル 投手用(ヨコ型)／サイズ11 (한정 투수용 요코형)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "ヨコ型 (horizontal type), 限定モデル",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイドウィズダム (Crest Hide Wisdom / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "スプレンディッドオレンジ",
+          "code": "52"
+        },
+        {
+          "color": "プラムブラウン",
+          "code": "68"
+        },
+        {
+          "color": "ブロンド",
+          "code": "80"
+        },
+        {
+          "color": "ビターオレンジ",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH33201/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "1AJGH33053",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH33053",
+      "name": "硬式用 ミズノプロ CRAFTED Edition ライリー型／サイズ11 (크래프티드 에디션 라일리형)",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "ライリー型 (Riley model)、強い打球を処理する内野手向け、ウエブ下ポケットの基本型",
+      "web": "クロス6ウエブ (Cross 6 web)",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "プレキシーエリート (Prexy Elite / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 74800
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH33053/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "throwingHands"
+      ]
+    },
+    {
+      "id": "1AJFH32000",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJFH32000",
+      "name": "硬式用 ミズノプロ CRAFTED Edition 一塁手用／中田型 (크래프티드 에디션 1루 미트 나카타형)",
+      "position": "first_base",
+      "positionDetail": "1루 미트",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "中田型 (Nakata Sho model)、より強い打球に対応しやすい, CRAFTED Edition",
+      "web": "タータンウェブ (Tartan web)",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "プレキシーエリート (Prexy Elite / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 74800
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJFH32000/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "sizeNote"
+      ]
+    },
+    {
+      "id": "1AJCH30010",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJCH30010",
+      "name": "硬式用 ミズノプロ 號SAKEBI 捕手用／M-R型 (號SAKEBI 포수 미트 M-R형)",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "M-R型 (MIDDLE&REGULAR, 中間サイズ・中間ポケット)、號SAKEBI、コンパクト設計で操作性重視",
+      "web": null,
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ジマニティレザーテン (Zimanity Leather Ten / 天然皮革：牛革, ミット専用レザー)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック",
+          "code": "09"
+        },
+        {
+          "color": "ナチュラルライム×ブラック",
+          "code": "4009"
+        },
+        {
+          "color": "ブロンド×コルク",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 68200
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJCH30010/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "throwingHands",
+        "sizeNote"
+      ]
+    },
+    {
+      "id": "1AJCH30100",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJCH30100",
+      "name": "硬式用 ミズノプロ 號SAKEBI Compact 捕手用／B-D型 (號SAKEBI Compact 포수 미트 B-D형)",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "B-D型 (BIG&DEEP, サイズ大・ポケット深い)、號SAKEBI Compact、芯薄め・扱いやすさ重視",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "ジェネラルキップレザー (General Kip Leather / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        },
+        {
+          "color": "スプレンディッドオレンジ×コルク",
+          "code": "5249"
+        },
+        {
+          "color": "ローズブラウン×ブロンド",
+          "code": "6680"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 68200
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJCH30100/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "throwingHands",
+        "sizeNote"
+      ]
+    },
+    {
+      "id": "1AJCH91920",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJCH91920",
+      "name": "硬式用 ミズノプロ 25年ブランドアンバサダーモデル 田宮裕涼型 (25 브랜드 앰버서더 타미야형 포수 미트)",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "田宮裕涼型 (Tamiya Yuna model)、M-R型 (MIDDLE&REGULAR)ベース、25년 브랜드 앰버서더 모델",
+      "web": null,
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ジマニティレザーテン (Zimanity Leather Ten / 天然皮革：牛革)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "ブラック×コルク",
+          "code": "0949"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 68200
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJCH91920/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "throwingHands",
+        "sizeNote"
+      ]
+    },
+    {
+      "id": "1AJGH16013",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH16013",
+      "name": "미즈노 프로 BSS 경식 1AJGH16013 내야글러브",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "BSS 내야수용 (선수형 미표기)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제네럴 킵 (General Kip)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 490000
+      },
+      "productUrl": "https://whatbaseball.com/product/미즈노-프로-bss-경식-1ajgh16013-내야글러브/10299/",
+      "imageUrl": null,
+      "_uncertain": [
+        "sizeInch",
+        "sizeNote",
+        "web",
+        "pocketDepth",
+        "colors",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH50713",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH5071353AROR",
+      "name": "미즈노 프로 엠막 복각판 1AJGH5071353AROR 내야수글러브 11.25 우투",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.25,
+      "sizeNote": "11.25\"",
+      "pattern": "엠막(M-Mac) 복각판 내야형 (한정 복각)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": null,
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 819000
+      },
+      "productUrl": "https://whatbaseball.com/product/미즈노-프로-엠막-복각판-1ajgh5071353aror-내야수글러브-1125-우투/13717",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "leather",
+        "colors",
+        "硬式/軟式 구분",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH22001",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH22001",
+      "name": "미즈노프로 투수글러브 다나카 1AJGH22001 오렌지 한정판 5DNA 테크놀로지",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": "12\"",
+      "pattern": "다나카(田中)型 (선수 모델), 5DNA",
+      "web": "다나카 웹 (Tanaka web)",
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "긴조 킵 (General/Kinjo Kip)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/미즈노프로수글러브-투수-다나카-1ajgh22001-오렌지-한정판-5dna-테크놀로지/22464/",
+      "imageUrl": null,
+      "_uncertain": [
+        "pocketDepth",
+        "colors.code",
+        "硬式/軟式 구분",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH10601",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH10601",
+      "name": "미즈노프로 가죽 시리즈 경식 투수용 1AJGH10601 (US 킵)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11 (해외직구 리스팅)",
+      "pattern": "투수용 size11 (US 킵 가죽 시리즈, 선수형 미표기)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "US Kip (US 킵 가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블론드(금발)",
+          "code": null
+        },
+        {
+          "color": "USA 코르크",
+          "code": null
+        },
+        {
+          "color": "블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 820000
+      },
+      "productUrl": "https://search.danawa.com/dsearch.php?query=1AJGH10601",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG",
+        "productUrl(개별 상세페이지 없음·검색결과 링크)"
+      ]
+    },
+    {
+      "id": "1AJGH11307",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH11307",
+      "name": "미즈노프로 A51 경식 외야수용 1AJGH11307",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N (해외직구 리스팅)",
+      "pattern": "A51 외야수용 size18N (선수형 미표기)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": null,
+        "grade": "A51"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "황토색(탄)",
+          "code": null
+        },
+        {
+          "color": "무광 블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 974670
+      },
+      "productUrl": "https://search.danawa.com/dsearch.php?query=1AJGH11307",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "leather",
+        "weightG",
+        "price(해외직구 마크업)",
+        "productUrl(개별 상세페이지 없음·검색결과 링크)"
+      ]
+    },
+    {
+      "id": "1AJGH27113",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH27113",
+      "name": "미즈노프로 테네이셔스 프로 엘리트 내야수 글러브 라임",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 8 (약 11.5\")",
+      "pattern": "테네이셔스 프로 엘리트",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": null,
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "라임",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 798000
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21686",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "leather.type",
+        "leather.grade",
+        "web",
+        "pocketDepth",
+        "sizeInch",
+        "중고/오더 리스팅"
+      ]
+    },
+    {
+      "id": "1AJGH20111",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH20111",
+      "name": "BSS 미즈노프로 투수 글러브 블랙",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": "약 12인치",
+      "pattern": "BSS / 마에다 켄타型",
+      "web": "마에다 켄타 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "제너럴 (생후 1년 미만 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 649800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=19560",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "leather.type"
+      ]
+    },
+    {
+      "id": "1AJGH19101",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH19101",
+      "name": "하가 미즈노프로 투수 글러브 장인 일본산 오렌지",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 12",
+      "pattern": "HAGA JAPAN 장인",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "크레스트하이드"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 799800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=20470",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "sizeInch"
+      ]
+    },
+    {
+      "id": "1AJGH14001",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH14001",
+      "name": "BSS 미즈노프로 투수 글러브",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": "약 12인치",
+      "pattern": "BSS",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "최상위 제너럴 (생후 1년 미만 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "옐로우",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 629800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=18419",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "leather.type"
+      ]
+    },
+    {
+      "id": "1AJGH14015",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH14015",
+      "name": "BSS 미즈노프로 내야수 올라운드 글러브",
+      "position": "infield",
+      "positionDetail": "내야 올라운드",
+      "sizeInch": null,
+      "sizeNote": "약 11.8",
+      "pattern": "BSS / 오가웹 스타일",
+      "web": "오가 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "최상위 제너럴"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 599800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=16285",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "leather.type",
+        "sizeInch",
+        "품절"
+      ]
+    },
+    {
+      "id": "1AJGH28211",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH28211",
+      "name": "미즈노프로 투수 글러브 오렌지",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": "12인치",
+      "pattern": "다카유키型",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제네럴 킵 (10% 미만 최상 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=22330",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "硬式/軟式 구분"
+      ]
+    },
+    {
+      "id": "1AJGH21101",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH21101",
+      "name": "하가 미즈노프로 투수 글러브 장인 일본산",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 12",
+      "pattern": "HAGA JAPAN 장인",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "프라우들리 엘리트"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        },
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 799800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21410",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "sizeInch"
+      ]
+    },
+    {
+      "id": "1AJGH16003",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH16003",
+      "name": "미즈노프로 내야 글러브 블랙",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": "11.5인치",
+      "pattern": "데릭지터型 / 변형바둑",
+      "web": "변형 바둑판 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "최상위 제너럴"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 649800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21018",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "leather.type"
+      ]
+    },
+    {
+      "id": "1AJGH26201",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH26201",
+      "name": "미즈노프로 다나카 투수 글러브 오렌지 한정판",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 12",
+      "pattern": "다나카 마사히로型",
+      "web": "다나카 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제네럴 킵 (10% 미만 최상 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21181",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "sizeInch"
+      ]
+    },
+    {
+      "id": "1AJGH20213",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH20213",
+      "name": "미즈노프로 내야 글러브 사카모토 웹 블랙",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": "11.5인치",
+      "pattern": "사카모토 하야토型",
+      "web": "사카모토 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "크레스트하이드"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 649800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=19810",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "leather.type"
+      ]
+    },
+    {
+      "id": "1AJGH26213",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH26213",
+      "name": "미즈노프로 크래프티드 에디션 사카모토 내야수 글러브 블랙",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": "약 11.5",
+      "pattern": "CRAFTED Edition / 사카모토型",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제네럴 킵 (천연 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21688",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "硬式/軟式 구분"
+      ]
+    },
+    {
+      "id": "1AJGH99101",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH99101",
+      "name": "미즈노프로 좌투 투수 글러브",
+      "position": "pitcher",
+      "positionDetail": "투수 (좌투)",
+      "sizeInch": 12,
+      "sizeNote": "12인치",
+      "pattern": "하야카와 타카히사型",
+      "web": "하야카와 타카히사 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제네럴 킵 (10% 미만 최상 소가죽)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "LH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21687",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "colors"
+      ]
+    },
+    {
+      "id": "1AJGH17023",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH17023",
+      "name": "BSS 미즈노프로 내야 글러브 변형십자웹",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": "11.5인치",
+      "pattern": "BSS / 구보타型 변형십자",
+      "web": "구보타 웹 (변형십자)",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "최상위 제너럴"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "탄",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 599800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=15283",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "leather.type",
+        "硬式/軟式 구분"
+      ]
+    },
+    {
+      "id": "1AJGH96901",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH96901",
+      "name": "미즈노프로 다나카 블루 다이아몬드 투수 글러브",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 13 (약 12.25\" 추정)",
+      "pattern": "다나카 마사히로型 / 타탄 MTH",
+      "web": "타탄 MTH 웹",
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제너럴 킵"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블루 다이아몬드",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 898000
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21000",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "pocketDepth",
+        "sizeInch"
+      ]
+    },
+    {
+      "id": "1AJGH22101",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH22101",
+      "name": "하가 미즈노프로 투수 글러브 30주년 한정 장인 일본산",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "미즈노 사이즈 12",
+      "pattern": "HAGA JAPAN 30주년 한정 장인",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "제너럴 킵 레더 (누벅 믹스)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "오렌지",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 998000
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21792",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "web",
+        "pocketDepth",
+        "sizeInch",
+        "품절"
+      ]
+    },
+    {
+      "id": "1AJGH16103",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH16103",
+      "name": "미즈노프로 커스터마이징(오더) 내야수 글러브",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": null,
+      "pattern": "커스터마이징(오더) 내야型",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": null,
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 798000
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21552",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG",
+        "sizeInch",
+        "sizeNote",
+        "leather.type",
+        "leather.grade",
+        "web",
+        "pocketDepth",
+        "colors",
+        "중고/오더 리스팅"
       ]
     }
   ]
