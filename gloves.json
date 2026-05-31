@@ -1,0 +1,1780 @@
+{
+  "meta": {
+    "line": "Mizuno Pro (GMP/ミズノプロ/미즈노프로) + Pro Select (GPS)",
+    "collectedAt": "2026-05-31",
+    "schemaVersion": "0.4",
+    "sources": [
+      {
+        "market": "US",
+        "site": "usa.mizuno.com",
+        "trust": "official"
+      },
+      {
+        "market": "JP",
+        "site": "jpn.mizuno.com",
+        "trust": "official (일부 리테일러 stand-in.jp 보완)"
+      },
+      {
+        "market": "KR",
+        "site": "yaguholic.com / baseballgoods.co.kr / danawa.com",
+        "trust": "retailer (공식 mizuno.co.kr 차단)"
+      }
+    ],
+    "notes": [
+      "position은 공식 페이지가 모든 모델에 'Middle Infielders...' 보일러플레이트를 노출해 부정확하므로 시리즈/사이즈 기준 교정값.",
+      "throwingHands의 'RH'=우투(Right-Hand Throw, 글러브는 왼손 착용), 'LH'=좌투. RH-only는 페이지 노출 한계일 수 있고 실제로는 좌투 주문 가능 경우 많음.",
+      "일본(JP) 모델의 사이즈 번호(9/11/15N 등)는 인치가 아니라 미즈노 자체 사이즈 스케일 → sizeInch=null, sizeNote에 원본 보존.",
+      "KR 데이터는 공식 사이트 차단으로 리테일러/가격비교 사이트 기반 → 정확도 낮음, _uncertain 다수.",
+      "price.amount 0 또는 null은 미확인. imageUrl은 저작권상 추후 공식 URL로만 채울 자리(null).",
+      "_uncertain: 공식/리테일러 페이지에 값이 불명확해 추정/미상인 필드.",
+      "KR 모델의 빈 스펙은 모델번호(1AJxx)를 일본 공식에 교차 조회해 보강함.",
+      "잔존 'web' 미상이 많은 이유: 미즈노는 SKU별 웹 패턴을 구조화 필드로 공개하지 않고 마케팅 문구/비교표로만 노출 → 다수 모델 웹명 확정 불가.",
+      "weightG: 실측 무게(g). 미즈노가 무게를 공개하지 않아 39종 중 3종만 확보(28201/91701/79003), 나머지 null → 엔진은 position/size 기반 무게등급 프록시로 보완.",
+      "pattern: 글러브 전체 형태(型). JP/KR은 선수형/형태코드(B-D型,TK型 등), US는 web+pocket 기반 형태 요약."
+    ]
+  },
+  "enums": {
+    "line": [
+      "Mizuno Pro",
+      "Pro Select"
+    ],
+    "market": [
+      "US",
+      "JP",
+      "KR"
+    ],
+    "position": [
+      "infield",
+      "pitcher",
+      "outfield",
+      "first_base",
+      "catcher"
+    ],
+    "pocketDepth": [
+      "shallow",
+      "regular",
+      "deep"
+    ],
+    "leatherType": [
+      "kip",
+      "steerhide"
+    ],
+    "throwingHand": [
+      "RH",
+      "LH"
+    ],
+    "source": [
+      "official",
+      "retailer"
+    ]
+  },
+  "gloves": [
+    {
+      "id": "GMP-400",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313406RG401150",
+      "name": "Mizuno Pro GMP-400 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야 (한정/특별 컬러)",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야 표준형, 깊은 포켓 (Deep 3 I-Web 계열)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "Deguchi steerhide (Tiger-Striping 디보싱)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Green",
+          "code": "RG40"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-400-mizuno-pro-11-5-baseball-glove/",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-4000R",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313198RG901150",
+      "name": "Mizuno Pro GMP-4000R 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야 (2루/유격/3루)",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 깊은 포켓 (Deep 3 G)",
+      "web": "Deep 3 G",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-4000r-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-4000S",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313199RG811150",
+      "name": "Mizuno Pro GMP-4000S 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야 (2루/유격/3루)",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 얕은 포켓 (Deep 3 N)",
+      "web": "Deep 3 N",
+      "pocketDepth": "shallow",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Tan",
+          "code": "RG81"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-4000s-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-5000D",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313200RG811175",
+      "name": "Mizuno Pro GMP-5000D 11.75\"",
+      "position": "infield",
+      "positionDetail": "내야 (2루/유격/3루)",
+      "sizeInch": 11.75,
+      "sizeNote": null,
+      "pattern": "내야형, 깊은 포켓 (Cross 4)",
+      "web": "Cross 4",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Tan",
+          "code": "RG81"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-5000d-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-6000R",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313201RG901175",
+      "name": "Mizuno Pro GMP-6000R 11.75\"",
+      "position": "infield",
+      "positionDetail": "내야 (2루/유격/3루)",
+      "sizeInch": 11.75,
+      "sizeNote": null,
+      "pattern": "내야형, 보통 포켓 (Cross 8)",
+      "web": "Cross 8",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-6000r-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-1000D",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313194RG811200",
+      "name": "Mizuno Pro GMP-1000D 12\"",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": null,
+      "pattern": "투수형, 깊은 포켓 (Tartan 4, 닫힌 웹)",
+      "web": "Tartan 4",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Tan",
+          "code": "RG81"
+        },
+        {
+          "hand": "LH",
+          "color": "Tan",
+          "code": "FR81"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-1000d-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "position",
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-1100D",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313195RG901200",
+      "name": "Mizuno Pro GMP-1100D 12\"",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": null,
+      "pattern": "투수형, 깊은 포켓 (Tartan 0S, 닫힌 웹)",
+      "web": "Tartan 0S",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        },
+        {
+          "hand": "LH",
+          "color": "Black",
+          "code": "FR90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-1100d-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "position",
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-7000D",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313202RG811275",
+      "name": "Mizuno Pro GMP-7000D 12.75\"",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형, 깊은 포켓 (Cross 6)",
+      "web": "Cross 6",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Tan",
+          "code": "RG81"
+        },
+        {
+          "hand": "LH",
+          "color": "Tan",
+          "code": "FR81"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-7000d-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-7100D",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313203RG901275",
+      "name": "Mizuno Pro GMP-7100D 12.75\"",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형, 깊은 포켓 (Shock Absorber 16)",
+      "web": "Shock Absorber 16",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        },
+        {
+          "hand": "LH",
+          "color": "Black",
+          "code": "FR90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-7100d-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GMP-3000",
+      "line": "Mizuno Pro",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313197RG901300",
+      "name": "Mizuno Pro GMP-3000 13\" First Base Mitt",
+      "position": "first_base",
+      "positionDetail": "1루 미트",
+      "sizeInch": 13,
+      "sizeNote": null,
+      "pattern": "1루 미트, H웹, 단단한 느낌",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "Deguchi Northern European Kip"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        },
+        {
+          "hand": "LH",
+          "color": "Black",
+          "code": "FR90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 450
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gmp-3000-mizuno-pro",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-10D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313204RG821200",
+      "name": "GPS-10D Pro Select 12\" (Pitcher)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": null,
+      "pattern": "투수형 (Tartan Shock, 닫힌 웹)",
+      "web": "Tartan Shock",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Camel",
+          "code": "RG82"
+        },
+        {
+          "hand": "LH",
+          "color": "Camel",
+          "code": "FR82"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-10d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-11D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313205RG901200",
+      "name": "GPS-11D Pro Select 12\" (Pitcher)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": 12,
+      "sizeNote": null,
+      "pattern": "투수형, 깊은 포켓 (Deep 2)",
+      "web": "Deep 2",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        },
+        {
+          "hand": "LH",
+          "color": "Black",
+          "code": "FR90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-11d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-40R",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313208RG901150",
+      "name": "GPS-40R Pro Select 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 보통 포켓 (Cross 8)",
+      "web": "Cross 8",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-40r-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-40S",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313209RG821150",
+      "name": "GPS-40S Pro Select 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 얕은 포켓 (Deep 3 C)",
+      "web": "Deep 3 C",
+      "pocketDepth": "shallow",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Camel",
+          "code": "RG82"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-40s-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-41R",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313210RG401150",
+      "name": "GPS-41R Pro Select 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 보통 포켓 (Deep 3 C)",
+      "web": "Deep 3 C",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Green",
+          "code": "RG40"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-41r-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-42R",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313328RG501150",
+      "name": "GPS-42R Pro Select 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "내야형, 보통 포켓 (Deep 3 N)",
+      "web": "Deep 3 N",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Blue",
+          "code": "RG50"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-42r-pro-select-11-5",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-50R",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313212RG901175",
+      "name": "GPS-50R Pro Select 11.75\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.75,
+      "sizeNote": null,
+      "pattern": "내야형, 보통 포켓 (Deep 1)",
+      "web": "Deep 1",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-50r-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-50D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313211RG401175",
+      "name": "GPS-50D Pro Select 11.75\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.75,
+      "sizeNote": null,
+      "pattern": "내야형, 깊은 포켓 (H웹)",
+      "web": "H",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Green",
+          "code": "RG40"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-50d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-51D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313329RG501175",
+      "name": "GPS-51D Pro Select 11.75\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.75,
+      "sizeNote": null,
+      "pattern": "내야형, 깊은 포켓 (H웹)",
+      "web": "H",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Blue",
+          "code": "RG50"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-51d-pro-select-11-75",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-70D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313213RG821275",
+      "name": "GPS-70D Pro Select 12.75\"",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형, 깊은 포켓 (Cross 2)",
+      "web": "Cross 2",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Camel",
+          "code": "RG82"
+        },
+        {
+          "hand": "LH",
+          "color": "Camel",
+          "code": "FR82"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-70d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-71D",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313214RG901275",
+      "name": "GPS-71D Pro Select 12.75\"",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": null,
+      "pattern": "외야형 (Shock 24)",
+      "web": "Shock 24",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Black",
+          "code": "RG90"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-71d-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-30",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313207RG821250",
+      "name": "GPS-30 Pro Select 12.5\" First Base Mitt",
+      "position": "first_base",
+      "positionDetail": "1루 미트",
+      "sizeInch": 12.5,
+      "sizeNote": null,
+      "pattern": "1루 미트, 클로즈드 3피스 웹",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Camel",
+          "code": "RG82"
+        },
+        {
+          "hand": "LH",
+          "color": "Camel",
+          "code": "FR82"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-30-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "GPS-20",
+      "line": "Pro Select",
+      "market": "US",
+      "source": "official",
+      "modelNumber": "313206RG823350",
+      "name": "GPS-20 Pro Select 33.5\" Catcher's Mitt",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": 33.5,
+      "sizeNote": "포수 미트는 둘레(inch) 기준 — 필드 글러브 길이와 비교 불가",
+      "pattern": "포수 미트 (33.5\")",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "premium Steerhide"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "hand": "RH",
+          "color": "Camel",
+          "code": "RG82"
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 330
+      },
+      "productUrl": "https://usa.mizuno.com/baseball-gps-20-pro-select",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH28201",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH28201",
+      "name": "ミズノプロ 5DNA 22모델 투수용 (ウェブ下ポケット普通)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "투수용 size11 / ウェブ下ポケット普通 (표준 투수형, 선수형 아님)",
+      "web": "ウェブ下ポケット普通 (closed)",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "kip",
+        "grade": "ジェネラルキップ (General Kip)"
+      },
+      "weightG": 609,
+      "weightSource": "JP 리테일러 스펙시트",
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        },
+        {
+          "color": "Black x Blonde",
+          "code": "0980"
+        },
+        {
+          "color": "Splendid Orange",
+          "code": "52"
+        },
+        {
+          "color": "Splendid Orange x Cork",
+          "code": "5259"
+        },
+        {
+          "color": "Bitter Orange",
+          "code": "542"
+        },
+        {
+          "color": "Rose Brown",
+          "code": "66"
+        },
+        {
+          "color": "Blonde",
+          "code": "80"
+        },
+        {
+          "color": "Blonde x Cork",
+          "code": "8059"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 62700
+      },
+      "productUrl": "https://jpn.mizuno.com/baseball/bssproducts/koushiki/1AJGH28201",
+      "imageUrl": null,
+      "_uncertain": []
+    },
+    {
+      "id": "1AJGH91701",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH91701",
+      "name": "ミズノプロ 高橋奎二型 투수용 (BSS 한정)",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11",
+      "pattern": "高橋奎二型 (다카하시 케이지 모델), 투수용 size11",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "kip",
+        "grade": "プレキシーキップ (Plexikin Kip)"
+      },
+      "weightG": 603,
+      "weightSource": "Amazon/BSS 리테일러 스펙",
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/baseball/bssproducts/koshiki/1AJGH91701",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth"
+      ]
+    },
+    {
+      "id": "1AJGH32213",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32213",
+      "name": "ミズノプロ 25년 춘하한정 내야수용",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 9",
+      "pattern": "紅林弘太郎型 (쿠레바야시 코타로/오릭스 모델), 내야 size9, 25SS 한정",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        },
+        {
+          "color": "Splendid Orange x Black",
+          "code": "5209"
+        },
+        {
+          "color": "Bitter Orange",
+          "code": "542"
+        },
+        {
+          "color": "Plum Brown x Blonde",
+          "code": "6880"
+        },
+        {
+          "color": "Blonde x Cork",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32213/",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH33200",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH33200",
+      "name": "ミズノプロ 한정 올라운드용",
+      "position": "infield",
+      "positionDetail": "내야 (올라운드)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 11 (all-round)",
+      "pattern": "올라운드용 size11 (기본 오더형, 특정 선수형 없음)",
+      "web": null,
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイドウィズダム (Crest Hide Wisdom)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        },
+        {
+          "color": "Splendid Orange",
+          "code": "52"
+        },
+        {
+          "color": "Plum Brown",
+          "code": "68"
+        },
+        {
+          "color": "Blonde",
+          "code": "80"
+        },
+        {
+          "color": "Bitter Orange",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH33200/",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH30003",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH30003",
+      "name": "ミズノプロ Classic 내야수용1",
+      "position": "infield",
+      "positionDetail": "내야 (유격/3루 지향)",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 9",
+      "pattern": "미즈노프로 Classic 내야수용1 size9 (Classic 내야 #1 형태)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンション J (Harmonia Tension J)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "Black x Cork",
+          "code": "0949"
+        },
+        {
+          "color": "Brick x Blonde",
+          "code": "4680"
+        },
+        {
+          "color": "Jasmine x Cork",
+          "code": "8149"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 66000
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH30003/",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH32207",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJGH32207",
+      "name": "ミズノプロ 25년 춘하한정 외야수용 (西川龍馬型)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 15N",
+      "pattern": "西川龍馬型 (니시카와 료마 모델), 외야용 size15N",
+      "web": "センターポケット深め型 (Center-pocket deep)",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "クレストハイド (Crest Hide)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        },
+        {
+          "color": "Bitter Orange",
+          "code": "542"
+        },
+        {
+          "color": "Blonde x Cork",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 69300
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJGH32207/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJFH33100",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJFH33100",
+      "name": "ミズノプロ Classic 한정컬러 1루수용 TK型",
+      "position": "first_base",
+      "positionDetail": "1루 미트",
+      "sizeInch": null,
+      "sizeNote": "1루 미트",
+      "pattern": "TK型 (1루 박스웹 정통형), Classic 한정컬러",
+      "web": "TK型 (Box)",
+      "pocketDepth": "regular",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ハーモニアステンション J (Harmonia Tension J)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "Bitter Orange",
+          "code": "542"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 71500
+      },
+      "productUrl": "https://jpn.mizuno.com/ec/disp/attgrp/1AJFH33100/",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJCH30000",
+      "line": "Mizuno Pro",
+      "market": "JP",
+      "source": "official",
+      "modelNumber": "1AJCH30000",
+      "name": "ミズノプロ 號 SAKEBI 捕手用 B-D型",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": "B-D型 (Big&Deep, 큰 사이즈/깊은 포켓)",
+      "pattern": "B-D型 (號SAKEBI 포수, 깊고 큰 포켓)",
+      "web": "B-D型 (Big&Deep)",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "ジマニティレザーテン (Zimanity Leather Ten)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "Black",
+          "code": "09"
+        },
+        {
+          "color": "Natural Lime x Black",
+          "code": "4009"
+        },
+        {
+          "color": "Blonde x Cork",
+          "code": "8049"
+        }
+      ],
+      "price": {
+        "currency": "JPY",
+        "amount": 68200
+      },
+      "productUrl": "https://jpn.mizuno.com/baseball/products/sakebi",
+      "imageUrl": null,
+      "_uncertain": [
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH79003",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH79003-09",
+      "name": "미즈노프로 HAGA CRAFTED 내야수 11.5\"",
+      "position": "infield",
+      "positionDetail": "내야",
+      "sizeInch": 11.5,
+      "sizeNote": null,
+      "pattern": "HAGA CRAFTED 내야수용 11.5 (장인 내야형, 선수형 없음)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "HAGA CRAFTED (장인 최고등급)"
+      },
+      "weightG": 548,
+      "weightSource": "yaguholic.com 상품스펙",
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": "09"
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 1189800
+      },
+      "productUrl": "https://yaguholic.com/product/7883",
+      "imageUrl": null,
+      "_uncertain": [
+        "web"
+      ]
+    },
+    {
+      "id": "1AJGH14101",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH14101",
+      "name": "미즈노프로 투수/올라운드 1AJGH14101 레몬",
+      "position": "pitcher",
+      "positionDetail": "투수",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 12 (≈12인치)",
+      "pattern": "투수/올라운드용 ~12in (투수/올라운드 형태, 선수형 없음)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "크레스트 하이드 슈페리어 엘리트"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "레몬",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 649800
+      },
+      "productUrl": "https://yaguholic.com/product/20067/",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH79907",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH79907",
+      "name": "미즈노프로 HAGA 외야수 1AJGH79907 옐로우",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": null,
+      "sizeNote": "ミズノ size 18N (HAGA 외야)",
+      "pattern": "HAGA CRAFTED 외야수용 (장인 외야형, 선수형 없음)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "HAGA"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [
+        {
+          "color": "옐로우",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 798800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=24357",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth(추정)",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH14207",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH14207",
+      "name": "미즈노프로 외야 1AJGH14207 12.75\" (블랙/옐로우)",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.75,
+      "sizeNote": "ミズノ size 18N",
+      "pattern": "외야수용 12.75 (Major Quality/USA스펙 외야형, 일본 선수형 없음)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": "steerhide",
+        "grade": "Crest Hide Wisdom (クレストハイドウィズダム)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "블랙",
+          "code": null
+        },
+        {
+          "color": "옐로우",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 599000
+      },
+      "productUrl": "https://www.baseballgoods.co.kr/goods/goods_view.php?goodsNo=1000017173",
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "pocketDepth(추정)",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJGH12117",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJGH12117",
+      "name": "미즈노프로 외야수 1AJGH12117 12.5\"",
+      "position": "outfield",
+      "positionDetail": "외야",
+      "sizeInch": 12.5,
+      "sizeNote": null,
+      "pattern": "외야수용 12.5 (Major Quality/USA스펙 외야형, 일본 선수형 없음)",
+      "web": null,
+      "pocketDepth": "deep",
+      "leather": {
+        "type": null,
+        "grade": null
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 598000
+      },
+      "productUrl": null,
+      "imageUrl": null,
+      "_uncertain": [
+        "web",
+        "leather",
+        "productUrl",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJFH18200",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJFH18200",
+      "name": "미즈노프로 1루 미트 1AJFH18200",
+      "position": "first_base",
+      "positionDetail": "1루 미트",
+      "sizeInch": null,
+      "sizeNote": "1루 미트",
+      "pattern": "新井貴浩型 (아라이 타카히로 은퇴기념 한정), 1루수용",
+      "web": "新井型 (Arai type)",
+      "pocketDepth": null,
+      "leather": {
+        "type": "steerhide",
+        "grade": "Crest Hide Wisdom (クレストハイドウィズダム)"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH",
+        "LH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 575000
+      },
+      "productUrl": "https://www.gallery2.co.jp/sports/baseball/item/143403",
+      "imageUrl": null,
+      "_uncertain": [
+        "pocketDepth",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJCR28100",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJCR28100",
+      "name": "미즈노프로 SAMURAI 포수 미트 1AJCR28100",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": "포수 미트",
+      "pattern": "SAMURAI 시리즈 포수 미트 (勝色 테마, 오더형 B타입)",
+      "web": "B-D型 (Big&Deep)",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": null,
+        "grade": "SAMURAI 시리즈"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [],
+      "price": {
+        "currency": "KRW",
+        "amount": 699800
+      },
+      "productUrl": "https://yaguholic.com/product/detail.html?product_no=21919",
+      "imageUrl": null,
+      "_uncertain": [
+        "leather type",
+        "weightG"
+      ]
+    },
+    {
+      "id": "1AJCR32100",
+      "line": "Mizuno Pro",
+      "market": "KR",
+      "source": "retailer",
+      "modelNumber": "1AJCR32100",
+      "name": "미즈노프로 SAKEBI 포수 미트 1AJCR32100 (컴팩트)",
+      "position": "catcher",
+      "positionDetail": "포수 미트",
+      "sizeInch": null,
+      "sizeNote": "컴팩트 (※軟식/연식 가능성 — 확인 필요)",
+      "pattern": "號SAKEBI Compact B-D型 (컴팩트 포수 미트, 얇고 단단한 코어)",
+      "web": "B-D型 (Big&Deep, Compact)",
+      "pocketDepth": "deep",
+      "leather": {
+        "type": null,
+        "grade": "SAKEBI 시리즈"
+      },
+      "weightG": null,
+      "weightSource": null,
+      "throwingHands": [
+        "RH"
+      ],
+      "colors": [
+        {
+          "color": "브라운",
+          "code": null
+        },
+        {
+          "color": "블론드",
+          "code": null
+        }
+      ],
+      "price": {
+        "currency": "KRW",
+        "amount": 651500
+      },
+      "productUrl": "https://jpn.mizuno.com/baseball/products/sakebi",
+      "imageUrl": null,
+      "_uncertain": [
+        "leather type",
+        "硬式/軟式 구분",
+        "weightG"
+      ]
+    }
+  ]
+}

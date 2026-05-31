@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>미즈노 프로 글러브 스펙 파인더</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" data-nav="home">⚾ 글러브 스펙 파인더</div>
+    <nav class="mainnav">
+      <button data-nav="home">홈</button>
+      <button data-nav="wizard">글러브 찾기</button>
+      <button data-nav="catalog">카탈로그</button>
+      <button data-nav="terms">용어 가이드</button>
+      <button data-nav="saved">내 저장함</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- 홈 -->
+    <section id="view-home" class="view">
+      <div class="hero">
+        <h1>나에게 맞는 미즈노 프로 글러브</h1>
+        <p>신체 정보·포지션·플레이 스타일을 입력하면 가죽·형태(型)·웹·무게를 우선해 스펙을 추천하고, 실제 모델과 매칭합니다.</p>
+        <button class="btn-primary" data-nav="wizard">글러브 찾기 시작 →</button>
+        <p class="muted">데이터 기준: <span id="home-count">…</span> · 규칙 기반(설명 가능) 추천</p>
+      </div>
+      <div class="home-cards">
+        <div class="hcard"><h3>① 입력</h3><p>손 길이·포지션·스타일·취향·예산</p></div>
+        <div class="hcard"><h3>② 추천</h3><p>1순위 + 대안 2개 · 항목별 근거</p></div>
+        <div class="hcard"><h3>③ 매칭</h3><p>실제 모델 비교 · 저장 · 공유</p></div>
+      </div>
+    </section>
+
+    <!-- 입력 마법사 -->
+    <section id="view-wizard" class="view hidden">
+      <div class="wizard-progress"><div id="wiz-bar"></div></div>
+      <div id="wiz-steps"></div>
+      <div class="wizard-nav">
+        <button id="wiz-prev" class="btn-ghost">← 이전</button>
+        <span id="wiz-steplabel" class="muted"></span>
+        <button id="wiz-next" class="btn-primary">다음 →</button>
+      </div>
+    </section>
+
+    <!-- 추천 결과 -->
+    <section id="view-result" class="view hidden">
+      <div class="result-head">
+        <h2>추천 결과</h2>
+        <div class="result-actions">
+          <button id="res-save" class="btn-ghost">저장</button>
+          <button id="res-share" class="btn-ghost">공유 링크</button>
+          <button id="res-print" class="btn-ghost">PDF/인쇄</button>
+          <button id="res-redo" class="btn-ghost">다시 입력</button>
+        </div>
+      </div>
+      <div id="result-warning" class="warning hidden"></div>
+      <div id="result-cards"></div>
+    </section>
+
+    <!-- 카탈로그 -->
+    <section id="view-catalog" class="view hidden">
+      <h2>제품 카탈로그</h2>
+      <div class="filters" id="catalog-filters"></div>
+      <div class="compare-bar">
+        <span id="compare-count">비교 0개</span>
+        <button id="compare-open" class="btn-primary" disabled>선택 비교 →</button>
+        <button id="compare-clear" class="btn-ghost">선택 해제</button>
+      </div>
+      <div id="catalog-list" class="card-grid"></div>
+    </section>
+
+    <!-- 비교 -->
+    <section id="view-compare" class="view hidden">
+      <div class="result-head">
+        <h2>모델 비교</h2>
+        <button data-nav="catalog" class="btn-ghost">← 카탈로그</button>
+      </div>
+      <div id="compare-table" class="compare-wrap"></div>
+    </section>
+
+    <!-- 용어 가이드 -->
+    <section id="view-terms" class="view hidden">
+      <h2>용어 가이드</h2>
+      <input id="terms-search" class="search" placeholder="용어 검색 (예: 웹, 킵, 포켓)" />
+      <div id="terms-list" class="terms-grid"></div>
+    </section>
+
+    <!-- 내 저장함 -->
+    <section id="view-saved" class="view hidden">
+      <h2>내 저장함</h2>
+      <p class="muted">브라우저에 저장된 추천 결과입니다.</p>
+      <div id="saved-list" class="saved-grid"></div>
+    </section>
+  </main>
+
+  <!-- 용어 사이드 패널 -->
+  <aside id="term-panel" class="term-panel hidden">
+    <button id="term-panel-close" class="panel-close">✕</button>
+    <h3 id="term-panel-title"></h3>
+    <p id="term-panel-body"></p>
+  </aside>
+  <div id="overlay" class="overlay hidden"></div>
+
+  <footer class="footer">개인용 도구 · 미즈노 프로 / Pro Select · 제품 데이터는 공식·리테일러 기준 큐레이션</footer>
+
+  <script src="js/terms.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
